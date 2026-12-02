@@ -1,32 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" fill="none">
 <defs>
-  <linearGradient id="bg" x1="80" y1="0" x2="1120" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#101D34"/></linearGradient>
-  <linearGradient id="line" x1="110" y1="40" x2="1090" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#5AA9FF" stop-opacity=".8"/><stop offset="1" stop-color="#3D74D8" stop-opacity=".1"/></linearGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#8CBFFF" stroke-opacity=".07" stroke-width="1"/></pattern>
-  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#080F1C"/><stop offset="1" stop-color="#14243B"/></linearGradient>
+  <linearGradient id="blue" x1="680" y1="70" x2="1120" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#77B9FF"/><stop offset="1" stop-color="#286AC7"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" stroke="#8ABEFF" stroke-opacity=".08"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="500" rx="24"/></clipPath>
 </defs>
-<rect width="1200" height="430" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="430" rx="22" fill="url(#grid)"/>
-<path d="M42 68H1158M42 362H1158" stroke="#6DAEFF" stroke-opacity=".2"/>
-<path d="M42 68V362M1158 68V362" stroke="#6DAEFF" stroke-opacity=".12"/>
-<circle cx="1030" cy="185" r="115" stroke="#4D9BFF" stroke-opacity=".12"/>
-<circle cx="1030" cy="185" r="82" stroke="#4D9BFF" stroke-opacity=".18" stroke-dasharray="3 8"/>
-<circle cx="1030" cy="185" r="48" stroke="#4D9BFF" stroke-opacity=".25"/>
-<path d="M875 290L950 220L1030 185L1110 105" stroke="url(#line)" stroke-width="2"/>
-<path d="M950 220L1000 300L1105 280" stroke="#5AA9FF" stroke-opacity=".35" stroke-width="1.5"/>
-<circle cx="875" cy="290" r="4" fill="#75B7FF"/><circle cx="950" cy="220" r="5" fill="#75B7FF"/><circle cx="1030" cy="185" r="7" fill="#75B7FF"/><circle cx="1110" cy="105" r="4" fill="#75B7FF"/><circle cx="1105" cy="280" r="3" fill="#75B7FF"/>
-<circle cx="1030" cy="185" r="18" fill="#4C9CFF" fill-opacity=".28" filter="url(#glow)"/>
-<g font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace">
-  <text x="76" y="112" fill="#79B9FF" font-size="14" letter-spacing="3">FIELD NOTES / 001</text>
-  <text x="76" y="190" fill="#F1F6FF" font-size="58" font-weight="700" letter-spacing="-2">MAKE</text>
-  <text x="76" y="254" fill="#F1F6FF" font-size="58" font-weight="700" letter-spacing="-2">IT WORK.</text>
-  <rect x="78" y="282" width="42" height="3" rx="1.5" fill="#5AA9FF"/>
-  <text x="78" y="324" fill="#A8BBD5" font-size="16">Curious builder — experimental, thoughtful,</text>
-  <text x="78" y="348" fill="#A8BBD5" font-size="16">always learning.</text>
-  <text x="890" y="350" fill="#75B7FF" font-size="11" letter-spacing="2">IDEAS → PROTOTYPES → PROJECTS</text>
-  <text x="1080" y="92" fill="#6F8EBA" font-size="10">BUILD / 001</text>
-  <text x="1080" y="106" fill="#6F8EBA" font-size="10">STATUS / EXPLORING</text>
+<g clip-path="url(#clip)">
+<rect width="1200" height="500" fill="url(#bg)"/><rect width="1200" height="500" fill="url(#grid)"/>
+<path d="M64 64H1136M64 436H1136" stroke="#8CBFFF" stroke-opacity=".2"/>
+<text x="72" y="105" fill="#82BFFF" font-family="monospace" font-size="15" letter-spacing="4">ELIAS ASLAN / SWITZERLAND</text>
+<text x="66" y="246" fill="#F3F7FF" font-family="Arial, Helvetica, sans-serif" font-size="126" font-weight="700" letter-spacing="-8">ELIAS</text>
+<text x="66" y="365" fill="#F3F7FF" font-family="Arial, Helvetica, sans-serif" font-size="126" font-weight="700" letter-spacing="-8">ASLAN<tspan fill="#66AEFF">.</tspan></text>
+<path d="M72 395H430" stroke="#5BA7FF" stroke-width="4"/>
+<text x="72" y="425" fill="#AFC2DC" font-family="monospace" font-size="16" letter-spacing="2">INFORMATIKER EFZ IN TRAINING</text>
+<g transform="translate(800 80)">
+  <circle cx="160" cy="160" r="150" stroke="#6EB2FF" stroke-opacity=".18" stroke-width="1.5"/>
+  <circle cx="160" cy="160" r="116" stroke="#6EB2FF" stroke-opacity=".32" stroke-dasharray="4 10"/>
+  <circle cx="160" cy="160" r="80" stroke="#6EB2FF" stroke-opacity=".5"/>
+  <path d="M160 10V310M10 160H310M54 54L266 266M266 54L54 266" stroke="#6EB2FF" stroke-opacity=".16"/>
+  <path d="M104 230V90H143L216 190V90" stroke="url(#blue)" stroke-width="22" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="216" cy="190" r="11" fill="#9BCBFF"/>
+  <circle cx="160" cy="160" r="190" stroke="#6EB2FF" stroke-opacity=".08"/>
 </g>
-<circle cx="76" cy="48" r="3" fill="#5AA9FF"/><text x="88" y="52" fill="#7D94B5" font-family="monospace" font-size="10" letter-spacing="2">ELIAS ASLAN / DEVELOPER IN PROGRESS</text>
-<text x="1124" y="395" fill="#607A9E" font-family="monospace" font-size="10" text-anchor="end">EST. BY CURIOSITY</text>
-</svg>
+<text x="1128" y="425" fill="#7FA2CB" font-family="monospace" font-size="12" text-anchor="end" letter-spacing="2">LEARNING BY BUILDING</text>
+</g></svg>
