@@ -44,7 +44,7 @@
   <text x="48" y="207" fill="#8FC4FF" font-family="monospace" font-size="12">$ cat ~/role.txt</text>
   <text x="48" y="233" fill="#B6C9DE" font-family="monospace" font-size="11">Informatiker EFZ in training</text>
   <text x="48" y="270" fill="#8FC4FF" font-family="monospace" font-size="12">$ ls ~/projects</text>
-  <text x="48" y="294" fill="#B6C9DE" font-family="monospace" font-size="9.5">study-hub/  califorge/  pfadi-siders/</text>\n  <rect x="48" y="282" width="8" height="14" rx="1" fill="#8FC4FF">
+  <text x="48" y="294" fill="#B6C9DE" font-family="monospace" font-size="9.5">study-hub/  califorge/  pfadi-siders/</text>\n  <rect x="260" y="282" width="8" height="14" rx="1" fill="#8FC4FF">
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.45;0.5;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
