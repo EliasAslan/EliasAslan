@@ -1,18 +1,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile-light.svg">
-  <img alt="Elias — curious builder, experimental developer" src="profile-dark.svg" width="100%">
+  <img alt="Elias Aslan — Informatiker EFZ in training" src="profile-dark.svg" width="100%">
 </picture>
 
-<h1 align="center">Elias Aslan</h1>
-
 <p align="center">
-  <samp>INFORMATIKER EFZ · CURIOUS BUILDER · ALWAYS LEARNING</samp>
+  Informatiker EFZ in training · Switzerland
 </p>
 
 <p align="center">
-  I like turning ideas into things that actually work.<br>
-  Currently learning my way through software development, one experiment at a time.
+  I build small projects to learn how software works and to try out ideas.
 </p>
 
 <p align="center">
@@ -23,31 +20,23 @@
 
 ---
 
-### / currently exploring
+### / learning & using
 
-```text
-01  Frontend       JavaScript · TypeScript · React · Svelte
-02  Foundations    HTML · CSS · Java · Python
-03  Data           SQL · Neon · Supabase
-04  Workflow       Git · GitHub · Vite
-```
-
-*Still learning, building, and figuring out what I enjoy most. The list is a snapshot, not a claim of expertise.*
-
-### / selected work
-
-| Project | What it is |
+| Area | Technologies |
 | --- | --- |
-| [Study Hub](https://github.com/EliasAslan/StudyHub) | An offline-first school hub with planning, a focus timer, notes, and optional Neon sync. Built with Svelte 5 and Vite. |
-| [Califorge](https://github.com/EliasAslan/Califorge) | A local-first calisthenics app for training plans, skills, and progress tracking. Built with React and Vite. |
-| [Pfadi Siders website](https://github.com/EliasAslan/Pfadi-sieders-web) | A website for my scout group, with information, activities, and ways to get involved. |
+| Frontend | JavaScript · TypeScript · React · Svelte |
+| Foundations | HTML · CSS · Java · Python |
+| Data | SQL · Neon · Supabase |
+| Tools | Git · GitHub · Vite |
 
-### / outside the editor
+### / selected projects
 
-Calisthenics · learning how things work · trying ideas · the occasional rabbit hole
+| Project | Description |
+| --- | --- |
+| [Study Hub](https://github.com/EliasAslan/StudyHub) | A school hub for planning, notes and focused study sessions. |
+| [Califorge](https://github.com/EliasAslan/Califorge) | A calisthenics app for training plans, skills and progress. |
+| [Pfadi Siders website](https://github.com/EliasAslan/Pfadi-sieders-web) | Website for my scout group, with information and activities. |
 
----
+### / beyond code
 
-<p align="center">
-  <sub>Built with curiosity. Improved by making things.</sub>
-</p>
+Calisthenics · learning · building things · exploring ideas
