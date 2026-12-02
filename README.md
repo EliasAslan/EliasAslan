@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="profile-dark.svg" alt="Elias Aslan — Informatiker EFZ in training" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile-light.svg">
+  <img src="profile-dark.svg" alt="Elias Blondiau — Informatiker EFZ in training" width="100%">
+</picture>
 
 <p align="center">
   <a href="https://github.com/EliasAslan?tab=repositories">PROJECTS</a>
@@ -10,10 +12,10 @@
   <a href="https://github.com/EliasAslan/Pfadi-sieders-web">PFADI SIEDERS</a>
 </p>
 
-### / selected work
+### / selected projects
 
-| Project | Description |
+| Project | What it is |
 | --- | --- |
-| [Study Hub](https://github.com/EliasAslan/StudyHub) | A school hub for planning, notes and focused study sessions. |
-| [Califorge](https://github.com/EliasAslan/Califorge) | A calisthenics app for training plans, skills and progress. |
+| [Study Hub](https://github.com/EliasAslan/StudyHub) | A school organiser for homework, exams, timetable, notes and focused study sessions. |
+| [Califorge](https://github.com/EliasAslan/Califorge) | A personal calisthenics training app for workout plans, skills and progress tracking. |
 | [Pfadi Siders website](https://github.com/EliasAslan/Pfadi-sieders-web) | Website for my scout group, with information and activities. |
