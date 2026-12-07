@@ -21,10 +21,10 @@
 | Project | What it is |
 | --- | --- |
 | [Study Hub](https://github.com/EliasAslan/StudyHub) | A school organiser for homework, exams, timetable, notes and focused study sessions. |
-| [Califorge](https://github.com/EliasAslan/Califorge) | A personal calisthenics training app for workout plans, skills and progress tracking. |
+| [Califorge](https://github.com/EliasAslan/Califorge) | A personal calisthenics training app for workout plans, skills and progress tracking. |   ![Kyubey](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Kyubey.gif)  
 | [Pfadi Siders website](https://github.com/EliasAslan/Pfadi-sieders-web) | Website for my scout group, with information and activities. |
 
 
-![Kyubey](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Kyubey.gif)    
+  
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>  
