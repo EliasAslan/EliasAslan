@@ -16,13 +16,13 @@
   <a href="https://github.com/EliasAslan/Pfadi-sieders-web">PFADI SIEDERS</a>
 </p>
 
-### / selected projects
+### / selected projects 
 
-| Project | What it is |  ![Kyubey](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Kyubey.gif)
+| Project | What it is |  
 | --- | --- |
 | [Study Hub](https://github.com/EliasAslan/StudyHub) | A school organiser for homework, exams, timetable, notes and focused study sessions. |
 | [Califorge](https://github.com/EliasAslan/Califorge) | A personal calisthenics training app for workout plans, skills and progress tracking. |     
-| [Pfadi Siders website](https://github.com/EliasAslan/Pfadi-sieders-web) | Website for my scout group, with information and activities. |
+| [Pfadi Siders website](https://github.com/EliasAslan/Pfadi-sieders-web) | Website for my scout group, with information and activities. |      ![Kyubey](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Kyubey.gif)
 
 
   
