@@ -1,3 +1,5 @@
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=header" width="100%"/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile-light.svg">
@@ -23,4 +25,6 @@
 | [Pfadi Siders website](https://github.com/EliasAslan/Pfadi-sieders-web) | Website for my scout group, with information and activities. |
 
 
-![Kyubey](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Kyubey.gif)
+![Kyubey](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Kyubey.gif)    ![Stats Card 4](https://awesome-github-stats.azurewebsites.net/user-stats/Mayur-Pagote?theme=github-dark&cardType=github)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>  
