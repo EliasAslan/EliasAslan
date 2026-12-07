@@ -25,6 +25,6 @@
 | [Pfadi Siders website](https://github.com/EliasAslan/Pfadi-sieders-web) | Website for my scout group, with information and activities. |
 
 
-![Kyubey](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Kyubey.gif)    ![Stats Card 10](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mayur-Pagote&theme=2077)
+![Kyubey](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Kyubey.gif)    
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>  
