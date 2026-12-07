@@ -4,6 +4,8 @@
   <img src="profile-dark.svg" alt="Elias Blondiau — Informatiker EFZ in training" width="100%">
 </picture>
 
+<img height="150" width="150" src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Wing%20Right.png">
+
 <p align="center">
   <a href="https://github.com/EliasAslan?tab=repositories">PROJECTS</a>
   &nbsp;·&nbsp;
